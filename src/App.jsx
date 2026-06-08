@@ -488,6 +488,7 @@ export default function App() {
 
             <div style={{ textAlign: "center", padding: "1.5rem", fontSize: "0.7rem", color: "#2a4a5e", borderTop: "1px solid #0f1e2e", marginTop: "1rem" }}>
                 Predictions based on statistical modelling and machine learning.
+                Model By Yuwin_2407
             </div>
         </div>
     );
