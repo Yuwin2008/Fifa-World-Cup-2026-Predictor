@@ -120,7 +120,7 @@ export default function App() {
                     Machine Learning · Monte Carlo · 10,000 Simulations
                 </div>
                 <h1 style={{
-                    fontSize: "clamp(1.8rem,4vw,3rem)", fontWeight: "700",
+                    fontSize: "clamp(1.6rem,3vw,2.4rem)", lineHeight: 1.05, fontWeight: "700",
                     background: "linear-gradient(135deg, #f59e0b, #fde68a, #f59e0b)",
                     WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
                     margin: "0 0 0.25rem", letterSpacing: "-0.02em"
@@ -129,6 +129,7 @@ export default function App() {
                 </h1>
                 <div style={{ fontSize: "1.1rem", color: "#94afc5", letterSpacing: "0.1em" }}>
                     AI Prediction Model — USA · Canada · Mexico
+                    By Yuwin_2407
                 </div>
                 <div style={{
                     display: "flex", justifyContent: "center", gap: "1.5rem", marginTop: "1rem",
