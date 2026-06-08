@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from "recharts";
+import { Analytics } from "@vercel/analytics/react";
 
 const DATA = {
     champion: { FR: 13.55, AR: 11.8, ES: 8.5, EN: 7.2, BR: 6.05, PT: 5.25, NL: 5.0, CO: 4.7, EC: 4.45, DE: 4.0, NO: 3.6, SN: 3.2, TR: 3.0, JP: 2.9, UY: 2.65, HR: 2.55, CH: 2.5, MX: 1.25, BE: 1.15, PY: 1.05 },
@@ -491,6 +492,7 @@ export default function App() {
                 Predictions based on statistical modelling and machine learning.
                 Model By Yuwin_2407
             </div>
+            <Analytics />
         </div>
     );
 }
